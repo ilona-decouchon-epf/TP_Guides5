@@ -6,4 +6,5 @@ package Personnage;
  */
 public class Princesse {
     
+    
 }
