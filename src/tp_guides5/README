@@ -1,2 +1,35 @@
 Projet pour le TP_Guides
-programme créant deux personnage et leurs donnant des armes
+OBJECTIF:Le programme permet de créer deux armes (une baguette et un pistolet) possédant chacune un nom et une durée de vie. 
+    Il permet également de créer deux personnages (une princesse et un chevalier) et d'attribuer une arme à chacun.
+
+FONCTIONNALITÉS :
+Créer une baguette et un pistolet avec un nom et une durée de vie.
+Créer une princesse et un chevalier avec un nom.
+Attribuer une arme à chaque personnage.
+Modifier l'arme attribuée à un personnage.
+Afficher le nom des personnages ainsi que le nom et la durée de vie de leurs armes.
+
+TECHNOLOGIES UTILISÉES :
+Java : langage de programmation utilisé.
+Héritage (extends) : permet aux classes Baguette et Pistolet d'hériter de Arme, et aux classes Chevalier et Princesse d'hériter de Personnages.
+Constructeurs (super) : permettent d'initialiser les objets en utilisant les constructeurs des classes mères.
+Getters : permettent de récupérer les informations des armes.
+Méthode setArme() : permet d'attribuer une arme à un personnage.
+
+ORGANISATION DU PROGRAMME :
+
+Package arme :
+
+Arme.java : contient les attributs communs aux armes (nom et durée de vie).
+Baguette.java : classe qui hérite de Arme et permet de créer une baguette.
+Pistolet.java : classe qui hérite de Arme et permet de créer un pistolet.
+
+Package personnages :
+
+Personnages.java : contient le nom du personnage, son arme et les méthodes permettant de l'attribuer et d'afficher les informations.
+Chevalier.java : classe qui hérite de Personnages et permet de créer un chevalier.
+Princesse.java : classe qui hérite de Personnages et permet de créer une princesse.
+
+Classe principale :
+
+Main.java : crée les deux armes et les deux personnages, attribue une arme à chacun et affiche les informations dans la console.
